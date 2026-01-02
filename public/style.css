@@ -1,0 +1,46 @@
+
+    body {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+    #touchpad {
+      flex: 1;
+      background: #222;
+      touch-action: none;
+    }
+    #keyboardInput {
+      height: 40px;
+      font-size: 18px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    #clickBtn {
+      height: 40px;
+      font-size: 18px;
+      background: #444;
+      color: white;
+      border: none;
+      width: 100%;
+    }
+    h1 {
+      margin: 10px;
+      color: white;
+      text-align: center;
+    }
+  
+
+   .idxbtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  } 
+  .btns{
+    height:10rem;
+    width:16rem;
+  }
+   .box{
+    height:100vh;
+   }
